@@ -1,0 +1,132 @@
+.page {
+  --rd-bg: var(--fr-gold);
+  --rd-ink: var(--fr-ink);
+  min-height: 100vh;
+  background-color: var(--rd-bg);
+  color: var(--rd-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(24px, 5vw, 48px);
+}
+
+.romanticPage {
+  --rd-bg: var(--ro-gold);
+  --rd-ink: var(--ro-ink);
+}
+
+.card {
+  width: 100%;
+  max-width: 620px;
+  background: var(--bg-cream);
+  border-radius: var(--radius-xl);
+  padding: clamp(32px, 5vw, 52px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  box-shadow: 0 28px 64px -26px rgba(57, 36, 63, 0.28);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.15rem, 4.2vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: rgba(57, 36, 63, 0.82);
+}
+
+.linkBox {
+  width: 100%;
+  border: 1.6px dashed rgba(57, 36, 63, 0.48);
+  border-radius: 12px;
+  padding: 16px 18px;
+  background: rgba(255, 255, 255, 0.72);
+  overflow-x: auto;
+}
+
+.linkText {
+  font-size: 1.02rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 24px;
+  padding-top: 4px;
+}
+
+.primaryBtn {
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--rd-ink);
+  color: var(--bg-cream);
+  padding: 14px 30px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  transition: transform 0.2s var(--ease-out), opacity 0.2s var(--ease-out);
+}
+
+.primaryBtn:hover {
+  transform: translateY(-1px);
+  opacity: 0.92;
+}
+
+.seeLink {
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.94rem;
+  color: rgba(57, 36, 63, 0.76);
+  padding-top: 4px;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(57, 36, 63, 0.28);
+}
+
+.statusDotOpened {
+  background: #2f855a;
+}
+
+.secondaryRow {
+  width: 100%;
+  margin-top: 8px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(57, 36, 63, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.86rem;
+  color: rgba(57, 36, 63, 0.7);
+}
+
+.secondaryLink,
+.secondaryBtn {
+  border: none;
+  background: transparent;
+  font-size: inherit;
+  color: inherit;
+  padding: 0;
+}
+
+.dot {
+  opacity: 0.45;
+}

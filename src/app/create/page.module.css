@@ -1,0 +1,326 @@
+.page {
+  --form-ink: var(--fr-ink);
+  --form-border: rgba(57, 36, 63, 0.24);
+  min-height: 100vh;
+  background-color: var(--bg-cream);
+  color: var(--form-ink);
+  transition: background-color 0.35s var(--ease-out), color 0.35s var(--ease-out);
+}
+
+.romanticPage {
+  --form-ink: var(--ro-ink);
+  --form-border: rgba(72, 28, 50, 0.26);
+  background-color: #fbf3ef;
+}
+
+.container {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: clamp(28px, 4vw, 48px) clamp(20px, 5vw, 40px) 80px;
+}
+
+.topRow {
+  margin-bottom: 26px;
+}
+
+.backLink {
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.1rem, 4.2vw, 3.1rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  margin-bottom: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.themeRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.themePill {
+  border: 1.8px solid var(--form-ink);
+  background: transparent;
+  color: var(--form-ink);
+  border-radius: var(--radius-pill);
+  padding: 11px 28px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  transition: background-color 0.25s var(--ease-out), color 0.25s var(--ease-out),
+    transform 0.2s var(--ease-out);
+}
+
+.themePill:hover {
+  transform: translateY(-1px);
+}
+
+.themePillActive {
+  background: var(--form-ink);
+  color: var(--bg-cream);
+}
+
+.rowThree {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label,
+.legend {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--form-ink);
+}
+
+.counter {
+  font-size: 0.78rem;
+  font-weight: 500;
+  opacity: 0.62;
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  background: #ffffff;
+  border: 1.5px solid var(--form-border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 0.98rem;
+  color: var(--form-ink);
+  transition: border-color 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out);
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: rgba(57, 36, 63, 0.45);
+}
+
+.romanticPage .input::placeholder,
+.romanticPage .textarea::placeholder {
+  color: rgba(72, 28, 50, 0.45);
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  outline: none;
+  border-color: var(--form-ink);
+  box-shadow: 0 0 0 3px rgba(57, 36, 63, 0.08);
+}
+
+.romanticPage .input:focus,
+.romanticPage .select:focus,
+.romanticPage .textarea:focus {
+  box-shadow: 0 0 0 3px rgba(217, 108, 133, 0.16);
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 132px;
+  line-height: 1.55;
+}
+
+.photoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.photoHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hint {
+  font-size: 0.8rem;
+  opacity: 0.68;
+}
+
+.photoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.photoSlot {
+  position: relative;
+  border: 1.5px dashed var(--form-border);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.72);
+  min-height: 132px;
+  overflow: hidden;
+  transition: border-color 0.2s var(--ease-out), background-color 0.2s var(--ease-out);
+}
+
+.photoSlot:hover {
+  border-color: var(--form-ink);
+  background: #ffffff;
+}
+
+.photoSlotPrimary {
+  border-style: solid;
+  background: #ffffff;
+}
+
+.uploadLabel {
+  height: 100%;
+  min-height: 132px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.fileInput {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.uploadTitle {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.uploadSub {
+  font-size: 0.78rem;
+  opacity: 0.64;
+}
+
+.previewWrap {
+  position: relative;
+  width: 100%;
+  height: 132px;
+}
+
+.previewImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.removePhotoBtn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  border-radius: 999px;
+  background: rgba(57, 36, 63, 0.86);
+  color: var(--fr-cream);
+  padding: 4px 10px;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.photoSize {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  border-radius: 999px;
+  background: rgba(255, 249, 239, 0.92);
+  color: var(--fr-ink);
+  padding: 3px 8px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.fieldset {
+  border: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stackedInputs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tagRow {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.tagRow .input {
+  padding-right: 54px;
+}
+
+.tagCounter {
+  position: absolute;
+  right: 12px;
+  font-size: 0.76rem;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.errorText {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #a62639;
+}
+
+.submitRow {
+  padding-top: 6px;
+}
+
+.primaryBtn {
+  border: none;
+  border-radius: var(--radius-pill);
+  background-color: var(--form-ink);
+  color: var(--bg-cream);
+  padding: 15px 34px;
+  font-size: 1rem;
+  font-weight: 700;
+  box-shadow: 0 12px 26px -14px rgba(57, 36, 63, 0.5);
+  transition: transform 0.25s var(--ease-out), opacity 0.25s var(--ease-out);
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+  opacity: 0.93;
+}
+
+@media (max-width: 720px) {
+  .rowThree,
+  .photoGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .primaryBtn {
+    width: 100%;
+  }
+}

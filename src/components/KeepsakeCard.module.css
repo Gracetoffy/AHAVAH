@@ -1,0 +1,276 @@
+.card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 22px;
+  overflow: hidden;
+  container-type: inline-size;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.45s var(--ease-out), box-shadow 0.45s var(--ease-out);
+}
+
+.inner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 6.5cqi;
+  gap: 3.4cqi;
+}
+
+/* ---------------- FRIENDSHIP (PDF Page 6) ---------------- */
+.friendship {
+  background-color: var(--fr-ink);
+  color: var(--fr-cream);
+}
+
+.friendship .inner {
+  align-items: stretch;
+  text-align: left;
+}
+
+.friendship .eyebrow {
+  font-family: var(--font-body);
+  font-size: 3.1cqi;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fr-gold);
+}
+
+.friendship .headline {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 7.4cqi;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  color: var(--fr-cream);
+  max-width: 19ch;
+}
+
+.friendship .photoFrame {
+  width: 100%;
+  height: 100%;
+  border-radius: 4cqi;
+  background-color: var(--fr-lavender);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.friendship .message {
+  font-family: var(--font-body);
+  font-size: 3.6cqi;
+  line-height: 1.42;
+  color: rgba(255, 249, 239, 0.94);
+  overflow-wrap: anywhere;
+}
+
+.friendshipTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2cqi;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 1.5cqi 3.2cqi;
+  border-radius: 999px;
+  font-size: 2.95cqi;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--fr-ink);
+}
+
+.pillGold {
+  background-color: var(--fr-gold);
+}
+
+.pillCoral {
+  background-color: var(--fr-coral);
+}
+
+.pillLavender {
+  background-color: var(--fr-lavender);
+}
+
+.friendship .footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2cqi;
+  padding-top: 2cqi;
+  font-size: 2.95cqi;
+  font-weight: 600;
+}
+
+.friendship .meta {
+  color: var(--fr-cream);
+}
+
+.friendship .credit {
+  color: var(--fr-gold);
+}
+
+/* ---------------- ROMANTIC (PDF Page 7) ---------------- */
+.romantic {
+  background-color: var(--ro-blush);
+  color: var(--ro-ink);
+}
+
+.romantic .inner {
+  align-items: center;
+  text-align: center;
+  padding: 6.5cqi 7cqi;
+}
+
+.romantic .eyebrow {
+  font-family: var(--font-body);
+  font-size: 3cqi;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ro-ink);
+  opacity: 0.88;
+}
+
+.romantic .headline {
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 7.4cqi;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: var(--ro-ink);
+}
+
+.romantic .photoFrame {
+  width: 92%;
+  height: 100%;
+  margin: 0 auto;
+  border-radius: 999px 999px 3.2cqi 3.2cqi;
+  background-color: var(--ro-rose);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.romantic .message {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 3.7cqi;
+  line-height: 1.38;
+  color: var(--ro-ink);
+  max-width: 32ch;
+  overflow-wrap: anywhere;
+}
+
+.romanticTags {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5cqi;
+  border-top: 1px solid rgba(72, 28, 50, 0.45);
+  border-bottom: 1px solid rgba(72, 28, 50, 0.45);
+  padding: 2.3cqi 0.8cqi;
+}
+
+.romanticTag {
+  flex: 1;
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 2.95cqi;
+  font-weight: 600;
+  color: var(--ro-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.romantic .footer {
+  margin-top: auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2cqi;
+  padding-top: 2cqi;
+  font-size: 2.95cqi;
+  font-weight: 600;
+  color: var(--ro-ink);
+}
+
+/* ---------------- SHARED MEDIA & WATERMARK ---------------- */
+.photoStage {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.photoPlaceholder {
+  font-family: var(--font-body);
+  font-size: 3.5cqi;
+  font-weight: 500;
+  color: var(--fr-ink);
+  opacity: 0.72;
+}
+
+.romantic .photoPlaceholder {
+  color: var(--ro-cream);
+  opacity: 0.9;
+}
+
+.watermarkBand {
+  position: absolute;
+  left: -18%;
+  right: -18%;
+  top: 50%;
+  transform: translateY(-50%) rotate(-20deg);
+  background: rgba(255, 249, 239, 0.94);
+  padding: 2.4cqi 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+  pointer-events: none;
+}
+
+.watermarkBand span {
+  font-family: var(--font-body);
+  font-size: 3.4cqi;
+  font-weight: 700;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--fr-ink);
+}
+
+.romantic .watermarkBand span {
+  color: var(--ro-ink);
+}
+
+/* Hero variant tuning */
+.heroVariant .inner {
+  padding: 6cqi;
+  gap: 3cqi;
+}
+
+.heroVariant .headline {
+  font-size: 7.2cqi;
+}

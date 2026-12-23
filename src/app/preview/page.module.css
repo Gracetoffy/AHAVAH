@@ -1,0 +1,308 @@
+.page {
+  --pv-ink: var(--fr-ink);
+  --pv-bg: #f7e9e4;
+  min-height: 100vh;
+  background-color: var(--pv-bg);
+  color: var(--pv-ink);
+}
+
+.romanticPage {
+  --pv-ink: var(--ro-ink);
+  --pv-bg: #f6e7e2;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: clamp(28px, 4vw, 48px) clamp(20px, 5vw, 52px) 72px;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.editLink {
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.samplePill {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(57, 36, 63, 0.08);
+  color: var(--pv-ink);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: start;
+  gap: clamp(32px, 5vw, 72px);
+}
+
+.leftCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.25rem, 4.2vw, 3.25rem);
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+}
+
+.subtitle {
+  font-size: 1.06rem;
+  line-height: 1.55;
+  color: rgba(57, 36, 63, 0.82);
+  max-width: 44ch;
+  margin-bottom: 8px;
+}
+
+.checkoutCard {
+  width: 100%;
+  background: var(--bg-cream);
+  border-radius: var(--radius-lg);
+  padding: clamp(24px, 3vw, 32px);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(57, 36, 63, 0.1);
+}
+
+.itemName {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.price {
+  font-size: 1.35rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+
+.input {
+  width: 100%;
+  background: #ffffff;
+  border: 1.5px solid rgba(57, 36, 63, 0.24);
+  border-radius: 10px;
+  padding: 13px 14px;
+  font-size: 0.98rem;
+  color: var(--pv-ink);
+  transition: border-color 0.2s var(--ease-out);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--pv-ink);
+}
+
+.errorText {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #a62639;
+}
+
+.payBtn {
+  width: 100%;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--pv-ink);
+  color: var(--bg-cream);
+  padding: 15px 24px;
+  font-size: 1.02rem;
+  font-weight: 700;
+  box-shadow: 0 12px 24px -14px rgba(57, 36, 63, 0.52);
+  transition: transform 0.2s var(--ease-out), opacity 0.2s var(--ease-out);
+}
+
+.payBtn:hover {
+  transform: translateY(-1px);
+  opacity: 0.94;
+}
+
+.paymentNote {
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: rgba(57, 36, 63, 0.72);
+}
+
+.previewPageLink {
+  border: none;
+  background: transparent;
+  padding: 4px 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.rightCol {
+  display: flex;
+  justify-content: center;
+}
+
+.cardWrap {
+  width: 100%;
+  max-width: 420px;
+}
+
+/* Watermarked Full Page Preview Modal */
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: rgba(34, 18, 38, 0.62);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modalSheet {
+  width: 100%;
+  max-width: 720px;
+  max-height: 88vh;
+  overflow-y: auto;
+  border-radius: var(--radius-xl);
+  color: var(--bg-cream);
+  box-shadow: 0 32px 80px -20px rgba(0, 0, 0, 0.55);
+}
+
+.modalFriendship {
+  background: var(--fr-ink);
+}
+
+.modalRomantic {
+  background: var(--ro-ink);
+}
+
+.modalHeader {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 24px;
+  background: rgba(255, 249, 239, 0.94);
+  color: var(--fr-ink);
+}
+
+.modalTag {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.modalClose {
+  border: none;
+  background: transparent;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.modalContent {
+  padding: 36px clamp(20px, 5vw, 44px) 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.modalTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+  line-height: 1.1;
+}
+
+.modalSub {
+  font-size: 1rem;
+  opacity: 0.85;
+}
+
+.modalPhotos {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.modalPhotoWrap {
+  aspect-ratio: 3 / 4;
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgba(255, 249, 239, 0.14);
+}
+
+.modalPhoto {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.modalLetter {
+  width: 100%;
+  background: var(--bg-cream);
+  color: var(--fr-ink);
+  border-radius: 16px;
+  padding: 24px 28px;
+  text-align: left;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.12rem;
+  line-height: 1.55;
+}
+
+.modalRomantic .modalLetter {
+  color: var(--ro-ink);
+}
+
+.modalSurpriseNote {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 880px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cardWrap {
+    max-width: 380px;
+  }
+}
